@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Liste de courses</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav aria-label="Fonctions">
+      <a href="#listes" id="onglet-listes">Listes</a>
+      <a href="#suivi" id="onglet-suivi">Suivi</a>
+    </nav>
+    <span id="connexion" role="status">Connexion…</span>
+  </header>
+
+  <main>
+    <a id="retour" hidden>← Toutes les listes</a>
+    <h1 id="titre"></h1>
+    <p id="resume"></p>
+
+    <form id="form-liste" hidden>
+      <input name="nom" aria-label="Nom de la liste" placeholder="Nouvelle liste" maxlength="80" autocomplete="off" required>
+      <button>Créer</button>
+    </form>
+
+    <form id="form-produit" hidden>
+      <input name="nom" aria-label="Produit" placeholder="Produit" maxlength="80" autocomplete="off" required>
+      <input name="commentaire" aria-label="Commentaire" placeholder="Commentaire (facultatif)" maxlength="200" autocomplete="off">
+      <button>Ajouter</button>
+    </form>
+
+    <ul id="contenu"></ul>
+    <div id="actions"></div>
+  </main>
+
+  <dialog id="dialogue" aria-labelledby="dialogue-titre">
+    <form method="dialog" id="form-dialogue">
+      <h2 id="dialogue-titre"></h2>
+      <label>Nom <input name="nom" maxlength="80" autocomplete="off" required></label>
+      <label id="champ-commentaire">Commentaire <input name="commentaire" maxlength="200" autocomplete="off"></label>
+      <div class="boutons">
+        <button type="button" id="annuler" class="discret">Annuler</button>
+        <button>Enregistrer</button>
+      </div>
+    </form>
+  </dialog>
+
+  <p id="message" role="alert" hidden></p>
+  <script type="module" src="app.js"></script>
+</body>
+</html>

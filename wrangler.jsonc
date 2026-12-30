@@ -1,0 +1,12 @@
+{
+  "name": "liste-courses",
+  "main": "src/index.js",
+  "compatibility_date": "2026-06-01",
+  // Les pages affichées dans le navigateur
+  "assets": { "directory": "./public" },
+  // Le mini-serveur partagé qui relie les téléphones en temps réel
+  "durable_objects": {
+    "bindings": [{ "name": "ESPACE", "class_name": "Espace" }]
+  },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["Espace"] }]
+}
